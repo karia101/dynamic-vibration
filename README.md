@@ -7,10 +7,12 @@
 ## 下载
 
 - 手动版 Manual：[DynamicVibration-v1.0.5-Manual-Language.apk](https://github.com/karia101/dynamic-vibration/releases/download/v1.0.5/DynamicVibration-v1.0.5-Manual-Language.apk)
-- 版本：`1.0.5`（`versionCode 26`）
-- SHA-256：`b0d779a6299ff7adca4951fc47b8669d871e6a48e46a376d1f958733a905b68c`
+- 版本：`1.0.5`（`versionCode 27`）
+- SHA-256：`1a42e898821fab35e38cd0f6803174ad6df4a6e62a512a897726b903badf813a`
 
 包名：`com.audio.haptify`。手机上一次只安装一个版本；切换版本前先卸载当前版本。
+
+**最近任务说明**：手动版不会出现在最近任务列表中，因此用最近任务上滑清理其他应用时不会把它强制停止。需要回到应用时，点桌面图标或常驻通知进入；停止服务请用应用内的「停止服务」按钮。
 
 ## 手动版有什么
 
