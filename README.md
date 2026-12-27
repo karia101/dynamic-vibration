@@ -7,8 +7,8 @@
 ## 下载
 
 - 手动版 Manual：[DynamicVibration-v1.0.5-Manual-Language.apk](https://github.com/karia101/dynamic-vibration/releases/download/v1.0.5/DynamicVibration-v1.0.5-Manual-Language.apk)
-- 版本：`1.0.5`（`versionCode 27`）
-- SHA-256：`1a42e898821fab35e38cd0f6803174ad6df4a6e62a512a897726b903badf813a`
+- 版本：`1.0.5`（`versionCode 28`）
+- SHA-256：`540b1ad7a639729ac72e49757e2247ca7e51084e9e38494366b4a7c8d811a56e`
 
 包名：`com.audio.haptify`。手机上一次只安装一个版本；切换版本前先卸载当前版本。
 
@@ -33,6 +33,16 @@
 - 抖音和抖音极速版在前台时抑制振动
 
 这些默认值与昨晚稳定版相同；参数加载代码已逐项核对。
+
+## 控制中心磁贴
+
+下拉控制中心，找到「动态振动」磁贴：
+
+- 点一下磁贴，会打开屏幕/音频捕获授权；选择「整个屏幕」并确认后开始振动。
+- 再点一下磁贴，停止振动。
+- 如果控制中心里暂时看不到，点控制中心的编辑/添加按钮，把「动态振动」磁贴加进去。
+
+磁贴使用 Android 14+ 的 `PendingIntent` 授权入口；旧版本上的 `Intent` 入口会导致点按无响应。
 
 ## 打开应用怎么使用
 
