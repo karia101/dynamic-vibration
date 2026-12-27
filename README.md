@@ -7,8 +7,8 @@
 ## 下载
 
 - 手动版 Manual：[DynamicVibration-v1.0.5-Manual-Language.apk](https://github.com/karia101/dynamic-vibration/releases/download/v1.0.5/DynamicVibration-v1.0.5-Manual-Language.apk)
-- 版本：`1.0.5`（`versionCode 25`）
-- SHA-256：`5eab8109d4c6293e60f9c5a87bf0e57f86aaa0ce9a47f9e9b24889ffa24316ad`
+- 版本：`1.0.5`（`versionCode 26`）
+- SHA-256：`b0d779a6299ff7adca4951fc47b8669d871e6a48e46a376d1f958733a905b68c`
 
 包名：`com.audio.haptify`。手机上一次只安装一个版本；切换版本前先卸载当前版本。
 
