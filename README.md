@@ -1,14 +1,18 @@
 # 动态振动 / Dynamic Vibration
 
-把手机正在播放的音乐、视频和电影里的低频节奏转换成触觉振动。**本仓库只发布手动版（中英双语）**。
+把手机正在播放的音乐、视频和电影里的低频节奏转换成触觉振动。**本仓库发布手动版和磁贴版两个版本（中英双语）**。
 
 > 本项目基于 [Haptify](https://github.com/ALEX5402/Haptify-android)（作者 ALEX5402）修改，原始版权和 MIT 许可证见 [LICENSE](LICENSE)。本项目不是 Haptify 官方版本。
 
 ## 下载
 
-- 手动版 Manual：[DynamicVibration-v1.0.5-Manual-Language.apk](https://github.com/karia101/dynamic-vibration/releases/download/v1.0.5/DynamicVibration-v1.0.5-Manual-Language.apk)
-- 版本：`1.0.5`（`versionCode 28`）
-- SHA-256：`540b1ad7a639729ac72e49757e2247ca7e51084e9e38494366b4a7c8d811a56e`
+两个版本功能相同，都是手动版、都支持中文 / English：
+
+- **手动版 Manual**（`versionCode 27`）：[DynamicVibration-v1.0.5-Manual-Language.apk](https://github.com/karia101/dynamic-vibration/releases/download/v1.0.5/DynamicVibration-v1.0.5-Manual-Language.apk)
+  - SHA-256：`1a42e898821fab35e38cd0f6803174ad6df4a6e62a512a897726b903badf813a`
+- **磁贴版 Tile**（`versionCode 28`）：[DynamicVibration-v1.0.5-Manual-Language-Tile.apk](https://github.com/karia101/dynamic-vibration/releases/download/v1.0.5/DynamicVibration-v1.0.5-Manual-Language-Tile.apk)
+  - SHA-256：`540b1ad7a639729ac72e49757e2247ca7e51084e9e38494366b4a7c8d811a56e`
+  - 额外修复了 Android 14+ 控制中心磁贴点按无响应；要使用顶部磁贴就装这个版本。
 
 包名：`com.audio.haptify`。手机上一次只安装一个版本；切换版本前先卸载当前版本。
 
@@ -42,7 +46,7 @@
 - 再点一下磁贴，停止振动。
 - 如果控制中心里暂时看不到，点控制中心的编辑/添加按钮，把「动态振动」磁贴加进去。
 
-磁贴使用 Android 14+ 的 `PendingIntent` 授权入口；旧版本上的 `Intent` 入口会导致点按无响应。
+磁贴版（versionCode 28）使用 Android 14+ 的 `PendingIntent` 授权入口；手动版（versionCode 27）的磁贴入口未做这项修复，请用应用内按钮启动。
 
 ## 打开应用怎么使用
 
@@ -108,7 +112,7 @@
 
 ## English quick guide
 
-- This repository releases only the **Manual** build.
+- This repository releases two builds: **Manual** (`versionCode 27`) and **Tile** (`versionCode 28`). The Tile build includes the Android 14+ Quick Settings tile fix; both are bilingual manual builds.
 - Install the APK, open the app, grant notification and audio permissions, and tap **Start service**.
 - In the Android capture dialog choose **Entire screen**, not **A single app**. Accept; then play music or video in another app.
 - A system screen-sharing indicator is required for internal audio capture and stays visible while capturing. After updates, reboots or stopping the service, grant capture again.

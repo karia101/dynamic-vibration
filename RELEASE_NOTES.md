@@ -1,8 +1,11 @@
 # 动态振动 v1.0.5（versionCode 28）· 手动版
 
-本 Release 只提供手动版（中英双语）。
+本 Release 提供两个版本（均为中英双语手动版）：
 
-快捷磁贴已修复：Android 14+ 改用 PendingIntent 启动捕获授权页，控制中心点一下即可开始，再点一下停止。
+- `DynamicVibration-v1.0.5-Manual-Language.apk`：手动版，versionCode 27。
+- `DynamicVibration-v1.0.5-Manual-Language-Tile.apk`：磁贴版，versionCode 28，修复了 Android 14+ 快捷磁贴点按无响应。
+
+磁贴版快捷磁贴已修复：Android 14+ 改用 PendingIntent 启动捕获授权页，控制中心点一下即可开始，再点一下停止。
 
 手动版不会出现在最近任务列表，避免用最近任务清理时被 HyperOS 强制停止；从桌面图标或常驻通知进入应用。
 
